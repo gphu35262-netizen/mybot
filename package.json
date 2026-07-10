@@ -1,10 +1,10 @@
 {
   "name": "mybot",
   "version": "1.0.0",
-  "description": "",
+  "description": "Telegram Casino Bot",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +12,6 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1",
-    "node-telegram-bot-api": "^1.1.2"
+    "node-telegram-bot-api": "^1.2.1"
   }
 }
